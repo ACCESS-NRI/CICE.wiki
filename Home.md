@@ -1,8 +1,10 @@
 Welcome to the ACCESS-CICE wiki!
 
+This is fork of CICE, used for ACCCES3 models (currently [ACCESS-OM3](https://github.com/accESS-NRI/access-om3)) 
+
 # Versions
 
-Versions in this repository follow the upstream version, with a modify for any fork specific commits.
+Versions in this repository follow the upstream version, with a modifier for any fork specific commits.
 
 e.g. 
 
