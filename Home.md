@@ -1,6 +1,6 @@
 Welcome to the ACCESS-CICE wiki!
 
-This is fork of CICE, used for ACCCES3 models (currently [ACCESS-OM3](https://github.com/accESS-NRI/access-om3)) 
+This is fork of CICE, used for ACCCES3 models (currently [ACCESS-OM3](https://github.com/accESS-NRI/access-om3), see http://access-om3-configs.access-hive.org.au/ and https://github.com/accESS-NRI/access-om3-configs  for details ) 
 
 # Versions
 
