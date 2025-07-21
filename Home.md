@@ -4,7 +4,7 @@ This is fork of CICE, used for ACCCES3 models (currently [ACCESS-OM3](https://gi
 
 # Versions
 
-Versions in this repository follow the upstream version, with a modifier for any fork specific commits.
+Versions in this repository follow the upstream version, with a modifier for any fork (i.e. ACCESS) specific commits.
 
 e.g. 
 
