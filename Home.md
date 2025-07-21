@@ -10,6 +10,8 @@ e.g.
 
 `CICE6.6.0-1` is ACCESS version 1 based on the upstream version `CICE6.6.0`
 
+versions in this repository should be added to [the access-cice spack package](https://github.com/ACCESS-NRI/spack-packages/blob/main/packages/access-cice/package.py#L21-L22)
+
 # Updating
 
 To update from upstream, any local commits need to be re-applied on top of the upstream commits. e.g. cherry-pick the access specific commits which are needed onto the desired upstream version
